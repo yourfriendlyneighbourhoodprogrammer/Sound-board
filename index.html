@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Soundboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Simple Soundboard</h1>
+      <p>Click a pad or use the keyboard shortcuts shown below.</p>
+    </header>
+
+    <section class="pad-grid">
+      <button class="pad" data-sound="dog" data-key="Q">
+        <span class="pad__label">Dog Bark</span>
+        <span class="pad__key">Q</span>
+        <span class="pad__ripple"></span>
+      </button>
+
+      <button class="pad" data-sound="clap" data-key="W">
+        <span class="pad__label">Clap</span>
+        <span class="pad__key">W</span>
+        <span class="pad__ripple"></span>
+      </button>
+
+      <button class="pad" data-sound="pop" data-key="E">
+        <span class="pad__label">Pop</span>
+        <span class="pad__key">E</span>
+        <span class="pad__ripple"></span>
+      </button>
+
+      <button class="pad" data-sound="laugh" data-key="R">
+        <span class="pad__label">Laugh</span>
+        <span class="pad__key">R</span>
+        <span class="pad__ripple"></span>
+      </button>
+    </section>
+
+    <section class="controls">
+      <div class="volume-control">
+        <label for="volume-slider">Volume</label>
+        <input
+          type="range"
+          id="volume-slider"
+          min="0"
+          max="1"
+          step="0.01"
+          value="1"
+        />
+      </div>
+
+      <div class="extra-controls">
+        <button id="mute-btn" aria-pressed="false">Mute</button>
+        <button id="theme-btn">Light Theme</button>
+      </div>
+
+      <div class="hint">
+        Tip: Press Q, W, E, or R on your keyboard.
+      </div>
+    </section>
+
+    <section class="visualizer">
+      <div class="bar bar-1"></div>
+      <div class="bar bar-2"></div>
+      <div class="bar bar-3"></div>
+      <div class="bar bar-4"></div>
+      <div class="bar bar-5"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
